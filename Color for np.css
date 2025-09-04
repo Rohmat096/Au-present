@@ -1,0 +1,9 @@
+img {
+    image-rendering: crisp-edges;
+    filter: contrast(120%) saturate(110%);
+}
+
+body{
+    background-color: rgb(142, 192, 172);
+color: rgb(89, 134, 121);
+}   
